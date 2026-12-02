@@ -9,6 +9,9 @@
 /services/deep-cleaning-wakad
 /services/deep-cleaning-kharadi
 /services/deep-cleaning-hinjewadi
+/services/sofa-cleaning-pune
+/services/office-cleaning-pune
+/services/post-construction-cleaning-pune
 /services/deep-cleaning
 /services/facade-cleaning
 /services/floor-polishing
